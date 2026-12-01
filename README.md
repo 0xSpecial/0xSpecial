@@ -17,7 +17,7 @@
 
 - 🔍 Doing **web application penetration testing** and **bug bounty** hunting, following my own documented methodology from recon to reporting.
 - 🛠️ Writing **Python** tools and automation, from security scripts to desktop utilities.
-- 📚 Currently sharpening: authentication & account-takeover flaws, OAuth / JWT attacks, SSRF and HTTP request smuggling.
+- 📚 Preparing for **HTB CWES** and documenting everything in my [Web Pentest Notes](https://github.com/0xSpecial/Web-Pentest-Notes): API security, injection, SSRF, JWT/OAuth and more.
 - 🧪 Practicing hands-on on [Hack The Box](https://profile.hackthebox.com/profile/019d74b0-8779-728e-9262-fedf6883dc07) and [TryHackMe](https://tryhackme.com/p/0xSpecial), and writing about it on [Medium](https://medium.com/@0x_Special).
 - 🎯 Looking for a role in **penetration testing / application security**.
 
@@ -53,9 +53,10 @@
 
 | Project | What it is |
 | --- | --- |
+| 🛡️ **[Web Pentest Notes](https://github.com/0xSpecial/Web-Pentest-Notes)** | My hands-on study notes for HTB CWES & bug bounty: OWASP API Top 10, GraphQL, SSTI, XXE, SSRF, LFI, JWT, OAuth, XSS and a full recon methodology. |
 | 🎙️ **[VoiceClip](https://github.com/0xSpecial/VoiceClip)** | Windows tray app: hold a hotkey, speak Arabic (MSA or Egyptian), release, and the transcript or its English translation lands in your clipboard. Python · Google Gemini · optional offline Whisper mode. |
 
-<!-- More projects coming: Red Nexus methodology, CTF / HackTheBox writeups -->
+<!-- More projects coming: CTF / HackTheBox writeups -->
 
 ### 📫 Contact
 
