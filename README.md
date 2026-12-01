@@ -19,7 +19,6 @@
   <img src="https://img.shields.io/badge/Preparing-HTB%20CWES-9FEF00?style=flat-square&logo=hackthebox&logoColor=black" alt="Preparing HTB CWES">
   <img src="https://img.shields.io/badge/Playing-HTB%20%7C%20TryHackMe-c0392b?style=flat-square&logo=tryhackme&logoColor=white" alt="Playing HTB and TryHackMe">
   <img src="https://img.shields.io/badge/Writing-Medium-000000?style=flat-square&logo=medium&logoColor=white" alt="Writing on Medium">
-  <img src="https://img.shields.io/badge/Open%20to-Work-2ea44f?style=flat-square" alt="Open to work">
 </p>
 
 - 🔍 Doing **web application penetration testing** and **bug bounty** hunting, following my own documented methodology from recon to reporting.
