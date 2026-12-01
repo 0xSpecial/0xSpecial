@@ -15,6 +15,13 @@
 
 ### 🧑‍💻 About me
 
+<p>
+  <img src="https://img.shields.io/badge/Preparing-HTB%20CWES-9FEF00?style=flat-square&logo=hackthebox&logoColor=black" alt="Preparing HTB CWES">
+  <img src="https://img.shields.io/badge/Playing-HTB%20%7C%20TryHackMe-c0392b?style=flat-square&logo=tryhackme&logoColor=white" alt="Playing HTB and TryHackMe">
+  <img src="https://img.shields.io/badge/Writing-Medium-000000?style=flat-square&logo=medium&logoColor=white" alt="Writing on Medium">
+  <img src="https://img.shields.io/badge/Open%20to-Work-2ea44f?style=flat-square" alt="Open to work">
+</p>
+
 - 🔍 Doing **web application penetration testing** and **bug bounty** hunting, following my own documented methodology from recon to reporting.
 - 🛠️ Writing **Python** tools and automation, from security scripts to desktop utilities.
 - 📚 Preparing for **HTB CWES** and documenting everything in my [Web Pentest Notes](https://github.com/0xSpecial/Web-Pentest-Notes): API security, injection, SSRF, JWT/OAuth and more.
@@ -54,6 +61,7 @@
 | Project | What it is |
 | --- | --- |
 | 🛡️ **[Web Pentest Notes](https://github.com/0xSpecial/Web-Pentest-Notes)** | My hands-on study notes for HTB CWES & bug bounty: OWASP API Top 10, GraphQL, SSTI, XXE, SSRF, LFI, JWT, OAuth, XSS and a full recon methodology. |
+| 📝 **[Write-ups](https://github.com/0xSpecial/Writeups)** | Step-by-step write-ups: CTF/HTB/THM challenges and authorized real-world bug-bounty findings (methodology, not flags). |
 | 🎙️ **[VoiceClip](https://github.com/0xSpecial/VoiceClip)** | Windows tray app: hold a hotkey, speak Arabic (MSA or Egyptian), release, and the transcript or its English translation lands in your clipboard. Python · Google Gemini · optional offline Whisper mode. |
 
 <!-- More projects coming: CTF / HackTheBox writeups -->
