@@ -7,7 +7,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Focus-Web%20App%20Security-c0392b?style=flat-square" alt="Focus: Web App Security">
-  <img src="https://img.shields.io/badge/Also-Python%20Automation-3776AB?style=flat-square&logo=python&logoColor=white" alt="Also: Python Automation">
+  <img src="https://img.shields.io/badge/Also-Python%20%26%20JS-3776AB?style=flat-square&logo=python&logoColor=white" alt="Also: Python & JS">
   <img src="https://img.shields.io/badge/Open%20to-Work-2ea44f?style=flat-square" alt="Open to work">
 </p>
 
