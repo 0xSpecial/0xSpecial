@@ -1,8 +1,8 @@
 <h1 align="center">Hi, I'm Ahmed Mohsen <code>0xSpecial</code></h1>
 
 <p align="center">
-  <b>Web Penetration Tester · Bug Bounty Hunter · Python Developer</b><br>
-  I break web applications to make them safer, and I write Python tools that automate the boring parts.
+  <b>Web Penetration Tester · Bug Bounty Hunter · Python & JS Developer</b><br>
+  I break web applications to make them safer, and I write tools that automate the boring parts.
 </p>
 
 <p align="center">
@@ -43,6 +43,7 @@
 </p>
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
   <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash">
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
@@ -52,7 +53,7 @@
 
 | Project | What it is |
 | --- | --- |
-| 🎙️ **[VoiceClip](https://github.com/AhmedPro999/VoiceClip)** | Windows tray app: hold a hotkey, speak Arabic (MSA or Egyptian), release, and the transcript or its English translation lands in your clipboard. Python · Google Gemini · optional offline Whisper mode. |
+| 🎙️ **[VoiceClip](https://github.com/0xSpecial/VoiceClip)** | Windows tray app: hold a hotkey, speak Arabic (MSA or Egyptian), release, and the transcript or its English translation lands in your clipboard. Python · Google Gemini · optional offline Whisper mode. |
 
 <!-- More projects coming: Red Nexus methodology, CTF / HackTheBox writeups -->
 
