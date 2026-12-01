@@ -1,0 +1,67 @@
+<h1 align="center">Hi, I'm Ahmed Mohsen <code>0xSpecial</code></h1>
+
+<p align="center">
+  <b>Web Penetration Tester · Bug Bounty Hunter · Python Developer</b><br>
+  I break web applications to make them safer, and I write Python tools that automate the boring parts.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Focus-Web%20App%20Security-c0392b?style=flat-square" alt="Focus: Web App Security">
+  <img src="https://img.shields.io/badge/Also-Python%20Automation-3776AB?style=flat-square&logo=python&logoColor=white" alt="Also: Python Automation">
+  <img src="https://img.shields.io/badge/Open%20to-Work-2ea44f?style=flat-square" alt="Open to work">
+</p>
+
+---
+
+### 🧑‍💻 About me
+
+- 🔍 Doing **web application penetration testing** and **bug bounty** hunting, following my own documented methodology from recon to reporting.
+- 🛠️ Writing **Python** tools and automation, from security scripts to desktop utilities.
+- 📚 Currently sharpening: authentication & account-takeover flaws, OAuth / JWT attacks, SSRF and HTTP request smuggling.
+- 🧪 Practicing hands-on on [Hack The Box](https://profile.hackthebox.com/profile/019d74b0-8779-728e-9262-fedf6883dc07) and [TryHackMe](https://tryhackme.com/p/0xSpecial), and writing about it on [Medium](https://medium.com/@0x_Special).
+- 🎯 Looking for a role in **penetration testing / application security**.
+
+### 🔐 What I test
+
+| Area | Topics |
+| --- | --- |
+| **Recon & attack surface** | Subdomain enumeration & takeover, URL crawling, parameter discovery, JS analysis & secret hunting, port scanning, Shodan, Google & GitHub dorking |
+| **Authentication & session** | Registration & login flaws, account takeover, password reset, OAuth 2.0, JWT attacks, session management |
+| **Injection & server-side** | SQLi, XSS, SSTI, command injection, SSRF, HTTP request smuggling, prototype pollution, content-type attacks |
+
+### 🧰 Toolbox
+
+<p>
+  <img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite">
+  <img src="https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge&logoColor=white" alt="Nmap">
+  <img src="https://img.shields.io/badge/Nuclei-1f2937?style=for-the-badge&logoColor=white" alt="Nuclei">
+  <img src="https://img.shields.io/badge/httpx-1f2937?style=for-the-badge&logoColor=white" alt="httpx">
+  <img src="https://img.shields.io/badge/sqlmap-8b0000?style=for-the-badge&logoColor=white" alt="sqlmap">
+  <img src="https://img.shields.io/badge/ffuf-1f2937?style=for-the-badge&logoColor=white" alt="ffuf">
+  <img src="https://img.shields.io/badge/Amass-1f2937?style=for-the-badge&logoColor=white" alt="Amass">
+  <img src="https://img.shields.io/badge/Shodan-B80000?style=for-the-badge&logoColor=white" alt="Shodan">
+</p>
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash">
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+</p>
+
+### 🚀 Featured projects
+
+| Project | What it is |
+| --- | --- |
+| 🎙️ **[VoiceClip](https://github.com/AhmedPro999/VoiceClip)** | Windows tray app: hold a hotkey, speak Arabic (MSA or Egyptian), release, and the transcript or its English translation lands in your clipboard. Python · Google Gemini · optional offline Whisper mode. |
+
+<!-- More projects coming: Red Nexus methodology, CTF / HackTheBox writeups -->
+
+### 📫 Contact
+
+<p>
+  <a href="https://profile.hackthebox.com/profile/019d74b0-8779-728e-9262-fedf6883dc07"><img src="https://img.shields.io/badge/Hack%20The%20Box-111927?style=for-the-badge&logo=hackthebox&logoColor=9FEF00" alt="Hack The Box"></a>
+  <a href="https://tryhackme.com/p/0xSpecial"><img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe"></a>
+  <a href="https://medium.com/@0x_Special"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"></a>
+</p>
+
+Open to opportunities in penetration testing and application security. Feel free to reach out!
